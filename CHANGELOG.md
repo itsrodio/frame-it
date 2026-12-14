@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.5.1](https://github.com/itsrodio/frame-it/compare/v0.5.0...v0.5.1) (2026-12-14)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** resolve dependabot vulnerabilities in transitive deps ([#39](https://github.com/itsrodio/frame-it/issues/39)) ([c7abb88](https://github.com/itsrodio/frame-it/commit/c7abb88fed9ce846a91b7c21c55f5ba04e6b181e))
+
+
+### ⚙️ CI
+
+* **release:** migrate Chrome Web Store publish to API v2 ([#32](https://github.com/itsrodio/frame-it/issues/32)) ([473fa80](https://github.com/itsrodio/frame-it/commit/473fa80af44004743af00f8cb36ffacd89534a1c))
+
 ## [0.5.0](https://github.com/itsrodio/frame-it/compare/v0.4.0...v0.5.0) (2026-11-24)
 
 
